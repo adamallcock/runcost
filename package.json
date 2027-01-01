@@ -61,8 +61,8 @@
     "packages/javascript/core"
   ],
   "devDependencies": {
-    "@ai-sdk/openai": "^4.0.51",
-    "ai": "^7.0.84",
-    "typescript": "7.0.2"
+    "@ai-sdk/openai": "^4.0.145",
+    "ai": "^7.1.22",
+    "typescript": "7.1.2"
   }
 }
